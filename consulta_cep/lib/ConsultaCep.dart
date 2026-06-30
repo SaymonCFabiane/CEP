@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'dart:convert';
 
-import 'package:consulta_cep/Endereco.dart';
+import 'package:flutter_application_cep/Endereco.dart';
 
 class ConsultaCep {
   static Future<Endereco> fetchCep(String cep) async {

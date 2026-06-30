@@ -1,4 +1,4 @@
-import 'package:consulta_cep/Endereco.dart';
+import 'package:flutter_application_cep/Endereco.dart';
 import 'package:flutter/material.dart';
 import 'package:mask_text_input_formatter/mask_text_input_formatter.dart';
 import 'ConsultaCep.dart';
